@@ -4,13 +4,35 @@
 
 ## Ciao, sono Danilo
 
-Studente di Scienze e Tecnologie Informatiche all'Università Federico II di Napoli e sviluppatore full-stack junior. Lavoro su backend in Kotlin/Spring Boot e Node.js, app Android con Jetpack Compose e web app in React.
+Laureato in Scienze e Tecnologie Informatiche all'Università Federico II di Napoli e sviluppatore full-stack junior. Lavoro su backend in Kotlin/Spring Boot e Node.js, app Android con Jetpack Compose e web app in React; con la tesi ho lavorato anche su computer vision e modelli visivo-linguistici in Python.
 
-- **Studio:** laurea triennale in Scienze e Tecnologie Informatiche, prevista a dicembre 2026.
+- **Studio:** laurea triennale in Scienze e Tecnologie Informatiche alla Federico II, conseguita a dicembre 2026 con una tesi sui knowledge graph da video.
 - **Cerco:** una prima esperienza come sviluppatore junior in un team dove crescere su progetti reali.
 - **Fuori dall'università:** coltivo la passione per lo sviluppo di videogiochi e sperimento con Unity, Unreal Engine e Godot.
 
 ## Progetti in evidenza
+
+### Knowledge graph da video — Tesi di laurea
+
+Tesi di laurea triennale, relatore prof. Bernardo Breve. Una pipeline in Python che, da un video qualsiasi e senza annotazioni, costruisce il knowledge graph della scena: la persona, gli oggetti e le relazioni fra loro (dove si trova un oggetto rispetto alla persona, se la persona lo guarda, se lo tocca).
+
+Si avvia con un solo comando e lavora in sei fasi:
+
+1. estrae i fotogrammi dal video;
+2. rileva gli oggetti a vocabolario aperto con YOLOE e la posa della persona;
+3. assegna un punteggio alle relazioni con una rete ispirata a RS-Net, addestrata in PyTorch;
+4. fa descrivere ogni fotogramma a un modello linguistico locale, con Ollama;
+5. fa scegliere gli oggetti dell'azione e le loro relazioni al modello visivo-linguistico Qwen3-VL-4B, su Google Colab, con una catena di ragionamento da un fotogramma all'altro;
+6. costruisce il grafo.
+
+Sui video esterni la pipeline trova l'oggetto dell'azione nell'80% dei casi e mantiene circa il 90% della qualità delle relazioni che ottiene sul dataset Action Genome.
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face%20Transformers-FFD21E?logo=huggingface&logoColor=black)
+![Ultralytics YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-111F68?logo=ultralytics&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=black)
 
 ### DietiEstates25 — Piattaforma immobiliare
 
@@ -73,6 +95,12 @@ SQL · Spring Data JPA
 <img src="https://skillicons.dev/icons?i=git,github,docker,cypress" alt="Git, GitHub, Docker, Cypress">
 
 SonarQube
+
+**AI e computer vision**
+
+<img src="https://skillicons.dev/icons?i=py,pytorch" alt="Python, PyTorch">
+
+Hugging Face Transformers · Ultralytics YOLO · Ollama · Google Colab
 
 **Game development**
 
